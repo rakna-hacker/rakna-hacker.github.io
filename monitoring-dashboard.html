@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Website Monitoring Dashboard – rakna-hacker.github.io</title>
+<meta name="claude:search" content="A one-page website monitoring dashboard for the site rakna-hacker.github.io. It shows uptime from UptimeRobot, speed scores and load metrics from PageSpeed Insights, and Google Search Console status, with slots to add report screenshots. Clean card layout, similar to a status page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--text:#14202b;--muted:#5b6b7a;--line:#e1e7ee;--good:#12a150;--goodbg:#e3f6ec;--warn:#c27803;--warnbg:#fdf1d8;--accent:#2563eb;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161d;--card:#18222c;--text:#e8eef4;--muted:#9bacbb;--line:#2a3745;--good:#3ddc84;--goodbg:#14321f;--warn:#f2b441;--warnbg:#3a2d10;--accent:#6ea0ff}}
+:root[data-theme="dark"]{--bg:#0f161d;--card:#18222c;--text:#e8eef4;--muted:#9bacbb;--line:#2a3745;--good:#3ddc84;--goodbg:#14321f;--warn:#f2b441;--warnbg:#3a2d10;--accent:#6ea0ff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:1.4rem;margin:0 0 4px}
+.sub{color:var(--muted);font-size:.9rem;margin:0 0 18px}
+.sub a{color:var(--accent)}
+h2{font-size:1.05rem;margin:26px 0 10px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.lbl{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.big{font-size:1.6rem;font-weight:700;margin-top:4px}
+.note{font-size:.8rem;color:var(--muted);margin-top:2px}
+.badge{display:inline-block;padding:3px 10px;border-radius:99px;font-size:.8rem;font-weight:600;background:var(--goodbg);color:var(--good)}
+.badge.warn{background:var(--warnbg);color:var(--warn)}
+.score{display:flex;flex-direction:column;align-items:center;gap:6px}
+.ring{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:1.25rem;border:5px solid var(--good);color:var(--good)}
+.shots{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.slot{background:var(--card);border:2px dashed var(--line);border-radius:12px;padding:10px;text-align:center}
+.slot img{max-width:100%;border-radius:8px;display:block;margin:0 auto 8px}
+.slot label{cursor:pointer;color:var(--accent);font-size:.85rem}
+.slot input{display:none}
+.slot .cap{font-weight:600;font-size:.9rem;margin-bottom:6px}
+.empty{color:var(--muted);font-size:.8rem;padding:26px 0}
+footer{margin-top:24px;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Website Monitoring Dashboard</h1>
+<p class="sub">Site: <a href="https://rakna-hacker.github.io">https://rakna-hacker.github.io</a> · Data as of 15 Dec 2026 · Tools: UptimeRobot, PageSpeed Insights, Google Search Console</p>
+
+<h2>Uptime · UptimeRobot</h2>
+<div class="grid">
+<div class="card"><div class="lbl">Current status</div><div class="big"><span class="badge">Up</span></div><div class="note">HTTP(S) monitor, checked every 5 min</div></div>
+<div class="card"><div class="lbl">Last 24 hours</div><div class="big">100%</div><div class="note">0 incidents</div></div>
+<div class="card"><div class="lbl">Last 7 days</div><div class="big">100%</div><div class="note">0 incidents, 0 min down</div></div>
+<div class="card"><div class="lbl">Last 30 days</div><div class="big">100%</div><div class="note">0 incidents, 0 min down</div></div>
+</div>
+
+<h2>Speed · PageSpeed Insights (mobile)</h2>
+<div class="grid">
+<div class="card score"><div class="ring">100</div><div class="lbl">Performance</div></div>
+<div class="card score"><div class="ring">96</div><div class="lbl">Accessibility</div></div>
+<div class="card score"><div class="ring">100</div><div class="lbl">Best practices</div></div>
+<div class="card score"><div class="ring">90</div><div class="lbl">SEO</div></div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="card"><div class="lbl">First Contentful Paint</div><div class="big">0.8 s</div></div>
+<div class="card"><div class="lbl">Largest Contentful Paint</div><div class="big">0.8 s</div></div>
+<div class="card"><div class="lbl">Total Blocking Time</div><div class="big">60 ms</div></div>
+<div class="card"><div class="lbl">Layout Shift (CLS)</div><div class="big">0</div></div>
+<div class="card"><div class="lbl">Speed Index</div><div class="big">0.8 s</div></div>
+</div>
+
+<h2>Errors · Google Search Console</h2>
+<div class="grid">
+<div class="card"><div class="lbl">Property</div><div class="big"><span class="badge">Verified</span></div><div class="note">URL prefix property</div></div>
+<div class="card"><div class="lbl">Performance report</div><div class="big"><span class="badge warn">Processing</span></div><div class="note">Google says to check again in a day or so</div></div>
+<div class="card"><div class="lbl">Errors reported</div><div class="big">None yet</div><div class="note">Indexing report will fill in as data arrives</div></div>
+</div>
+
+<h2>Screenshots</h2>
+<div class="shots">
+<div class="slot"><div class="cap">UptimeRobot</div><div class="empty">No image yet</div><label>Choose screenshot<input type="file" accept="image/*"></label></div>
+<div class="slot"><div class="cap">PageSpeed Insights</div><div class="empty">No image yet</div><label>Choose screenshot<input type="file" accept="image/*"></label></div>
+<div class="slot"><div class="cap">Search Console</div><div class="empty">No image yet</div><label>Choose screenshot<input type="file" accept="image/*"></label></div>
+</div>
+
+<footer>Built for the Nexlevr SOC &amp; Threat Hunting Internship, Intermediate Quest 1.</footer>
+</div>
+<script>
+document.querySelectorAll('.slot input').forEach(function(inp){
+  inp.addEventListener('change',function(){
+    var f=inp.files&&inp.files[0];if(!f)return;
+    var r=new FileReader();
+    r.onload=function(){
+      var slot=inp.closest('.slot');
+      var old=slot.querySelector('img,.empty');
+      var img=document.createElement('img');img.src=r.result;img.alt='Screenshot';
+      if(old)old.replaceWith(img);
+    };
+    r.readAsDataURL(f);
+  });
+});
+</script>
+</body>
+</html>
